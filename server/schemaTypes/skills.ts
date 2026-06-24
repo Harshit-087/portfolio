@@ -10,7 +10,11 @@ export const skills = defineType({
         defineField({
             name: 'category',
             type: 'string',
+<<<<<<< HEAD
             options: { list: ['Frontend', 'Backend', 'Tools', 'DevOps'] }
+=======
+            options: { list: ['Frontend', 'Backend', 'Tools', 'DevOps','Machine learning','query Language','API'] }
+>>>>>>> feature/skills-ui
         }),
     ],
 })

@@ -24,7 +24,11 @@
 }
 
 body {
+<<<<<<< HEAD
   background: var(--background);
+=======
+  background: transparent;
+>>>>>>> feature/skills-ui
   color: var(--foreground);
   font-family: var(--font-sans);
   scroll-behavior: smooth;

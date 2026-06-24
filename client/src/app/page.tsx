@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
@@ -52,3 +53,13 @@ export default async function Page() {
     </main>
   );
 }
+=======
+import HomePage from "@/components/pages/HomePage";
+import { fetchPortfolioData } from "@/lib/portfolio-data";
+
+export default async function Page() {
+  const data = await fetchPortfolioData();
+
+  return <HomePage profile={data.profile} />;
+}
+>>>>>>> feature/skills-ui
