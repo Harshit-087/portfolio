@@ -1,0 +1,11 @@
+# Place 3D models here for GLTF loading (optional)
+
+- `room.glb` — isometric low-poly room (replaces procedural room when present)
+- `puppy.glb` — roaming puppy model (replaces procedural puppy when present)
+
+Generate optimized GLTFs with baked lighting via the GLTFJSX pipeline:
+
+```bash
+npx gltfjsx public/models/room.glb --transform
+npx gltfjsx public/models/puppy.glb --transform
+```

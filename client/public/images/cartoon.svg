@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#1e293b"/>
+  <circle cx="200" cy="160" r="80" fill="#3b82f6" opacity="0.3"/>
+  <circle cx="200" cy="150" r="70" fill="#d4a574"/>
+  <circle cx="175" cy="135" r="8" fill="#1a1a2e"/>
+  <circle cx="225" cy="135" r="8" fill="#1a1a2e"/>
+  <path d="M185 175 Q200 190 215 175" stroke="#1a1a2e" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <rect x="155" y="210" width="90" height="120" rx="20" fill="#6366f1"/>
+  <rect x="130" y="220" width="30" height="90" rx="12" fill="#d4a574"/>
+  <rect x="240" y="220" width="30" height="90" rx="12" fill="#d4a574"/>
+  <text x="200" y="370" text-anchor="middle" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="14">Add cartoon.png to replace</text>
+</svg>
